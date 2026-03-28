@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+    <h1>Our First Date!!!💗✨</h1>
+    <p id="text"></p>
+</div>
+
+<script>
+const message = "From talking to you on chat to planning a date with you... we have come a long way my love. We again proved that the distance can't stop us from being totally in love. I am so excited for our first ever date babyyyyyyyyy💗";
+
+let i = 0;
+
+function type() {
+    if (i < message.length) {
+        document.getElementById("text").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(type, 40);
+    }
+}
+
+type();
+</script>
+
+</body>
+</html>

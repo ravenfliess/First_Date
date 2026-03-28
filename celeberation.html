@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>YAY ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 💖 Background GIF -->
+<div class="gif-bg"></div>
+
+<!-- 💎 Content -->
+<div class="card">
+    <h1 class="pop">YOU SAID YES... finally 😭❤️</h1>
+    <p>This made my whole day, my love 💖</p>
+
+    <button onclick="nextPage()">Click here 💌</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+function nextPage() {
+    window.location.href = "message.html";
+}
+
+setInterval(() => {
+    confetti({
+        particleCount: 120,
+        spread: 70,
+        origin: { y: 0.6 }
+    });
+}, 800);
+</script>
+
+</body>
+</html>
